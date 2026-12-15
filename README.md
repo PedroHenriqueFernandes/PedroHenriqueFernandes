@@ -36,4 +36,4 @@ I started in electronics, with C++ firmware on ESP32 for an agricultural IoT tel
 ## Contact
 
 - LinkedIn: [pedro-hfernandes](https://www.linkedin.com/in/pedro-hfernandes)
-- Email: [contact@pedrohenriquefernandes.com](mailto:contact@pedrohenriquefernandes.com)
+- Email: [pedro.h.fernandes752@gmail.com](mailto:pedro.h.fernandes752@gmail.com)
