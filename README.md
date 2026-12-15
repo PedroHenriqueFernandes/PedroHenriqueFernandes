@@ -18,13 +18,20 @@ I take AI to production on two fronts: in products, with LLM assistants on threa
 
 Both codebases are private, so most of my work does not show on this profile.
 
+## Achievements
+
+🏆 **1st place, 2024 Armed Forces Innovation Awards (Portugal)**  
+For CARAVEL, an advanced threat intelligence platform, with the AbuseTotal team.  
+Presented at the Portuguese Naval School by the Chief of the General Staff of the Armed Forces.  
+[Official announcement](https://www.emgfa.gov.pt/pt/comunicacao/noticias/Paginas/Cerim%C3%B3nia-de-entrega-de-Pr%C3%A9mios-de-Inova%C3%A7%C3%A3o-nas-For%C3%A7as-Armadas-2024-.aspx)
+
 ## Stack
 
 TypeScript · NestJS · React · Next.js · React Native · Python · PostgreSQL · ArangoDB · Redis · LLMs · MCP · Claude Code · Kubernetes · ArgoCD
 
 ## Background
 
-I started in electronics, with C++ firmware on ESP32 for an agricultural IoT telemetry system. I hold a degree in Systems Analysis and Development from Fatec, with an exchange semester at the Polytechnic Institute of Bragança, Portugal. 1st place at the 2024 Armed Forces Innovation Awards.
+I started in electronics, with C++ firmware on ESP32 for an agricultural IoT telemetry system. I hold a degree in Systems Analysis and Development from Fatec, with an exchange semester at the Polytechnic Institute of Bragança, Portugal.
 
 ## Contact
 
