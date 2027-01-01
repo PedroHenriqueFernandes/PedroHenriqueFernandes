@@ -11,7 +11,7 @@ I take AI to production on two fronts: in products, with LLM assistants on threa
 - Help lead the team's move to agent-driven development, with internal tooling that gives coding agents supervised autonomy and one quality standard across the team.
 - The platform's process has grown into a base of more than 4,000 architecture and product decisions that engineers and agents read before they change the code.
 
-**MTG**, the family office of Magazine Luiza: lead developer of the finance and investment platform, across backend, web and mobile.
+**MTG**, the family office of Magazine Luiza: tech lead of the finance and investment platform, across backend, web and mobile.
 
 - Took generative AI to production in an assistant that answers managers' questions about financial operations, with data privacy (LGPD) built in.
 - Automated data intake from the ERP and investment providers, built internal audit controls, and moved production to Kubernetes with GitOps.
